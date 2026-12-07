@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="snap">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,7 +8,7 @@
 <meta property="og:title" content="HiHello | Yedam Lee" />
 <meta property="og:description" content="A digital letter-writing app, designed, coded, and deployed solo." />
 <meta property="og:image" content="https://ylee862.github.io/portfolio/images/hihello/hihello_mockup.webp" />
-<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -31,200 +31,214 @@
 </header>
 
 <main id="content">
-  <div class="wrap case-top">
-    <div class="case-crumbs"><a href="index.html#work">← All work</a><span>Case study 04 / 04</span></div>
-    <h1 class="case-title">HiHello</h1>
 
-    <div class="case-intro">
-      <div class="hero-copy">
-        <p class="case-statement">A digital letter-writing app. You pick a postcard, write a note, add up to two photos, then seal it. Your friend can't open it for five days. I designed, coded and deployed it solo to explore how small rituals, not more features, can make a digital moment feel intentional.</p>
-        <div class="hero-actions">
-          <a href="https://hihello.hi862.workers.dev" class="btn btn-solid" target="_blank" rel="noopener">Try the live app ↗</a>
+  <!-- COVER: the envelope opens -->
+  <section class="slide slide--cover" data-title="Overview">
+    <div class="wrap">
+      <div class="case-crumbs" data-reveal="fade"><a href="index.html#work">← All work</a><span>Case study 04 / 04</span></div>
+      <div class="stage stage--hihello" data-reveal="scale" style="margin-top:clamp(20px,3vh,32px)">
+        <div class="envelope">
+          <div class="env-back"></div>
+          <div class="env-letter">
+            <span class="env-hi">hi</span>
+            <span class="env-photo p1"><img src="images/hihello/hihello_photo_1.webp" alt="" width="184" height="84"></span>
+            <span class="env-photo p2"><img src="images/hihello/hihello_photo_2.webp" alt="" width="184" height="74"></span>
+            <span class="env-sign">hi-hello</span>
+          </div>
+          <div class="env-front"></div>
+          <div class="env-flap"></div>
+          <div class="env-seal"></div>
         </div>
+        <p class="stage-note">Tap the envelope</p>
       </div>
-      <dl class="details">
-        <div class="details-row"><dt>Role</dt><dd>Solo: product design and development</dd></div>
-        <div class="details-row"><dt>Timeline</dt><dd>5 weeks</dd></div>
-        <div class="details-row"><dt>Tools</dt><dd>Figma, Claude Code, Cloudflare</dd></div>
-        <div class="details-row"><dt>Status</dt><dd>Live, used by 4 people so far</dd></div>
+      <div class="cover-head">
+        <h1 class="cover-title" data-reveal="line"><span>HiHello</span></h1>
+        <p class="cover-line" data-reveal>A digital letter you seal before sending. Your friend can see it waiting, but can't open it for five days.<br><a href="https://hihello.hi862.workers.dev" class="btn btn-solid" target="_blank" rel="noopener">Try the live app ↗</a></p>
+      </div>
+      <dl class="meta" data-reveal>
+        <div><dt>Role</dt><dd>Solo: product design and development</dd></div>
+        <div><dt>Timeline</dt><dd>5 weeks</dd></div>
+        <div><dt>Tools</dt><dd>Figma, Claude Code, Cloudflare</dd></div>
+        <div><dt>Status</dt><dd>Live, used by 4 people so far</dd></div>
       </dl>
     </div>
+  </section>
 
-    <section class="brief" aria-label="Project at a glance">
-      <div class="brief-item">
-        <p class="label">Problem</p>
-        <p class="brief-text">Messages are instant to send, and just as quick to forget. The anticipation of a letter is gone.</p>
+  <!-- AT A GLANCE -->
+  <section class="slide" data-title="At a glance">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal><span class="num"></span>At a glance</p>
+      <h2 class="slide-h" data-reveal>Most of my work removes friction. This was an experiment in adding it on purpose.</h2>
+      <div class="glance">
+        <div data-reveal><p class="k">Problem</p><p>Messages are instant to send, and just as quick to forget.</p></div>
+        <div data-reveal><p class="k">Decision</p><p><strong>Keep the rituals of a letter</strong> (choosing, sealing, waiting), cut the chores.</p></div>
+        <div data-reveal><p class="k">Result</p><p>Live in 5 weeks. Early users said they <strong>put more thought into what they wrote</strong>.</p></div>
+        <div data-reveal><p class="k">Not proven yet</p><p>The five-day wait is a hypothesis. Nobody has commented on the wait itself.</p></div>
       </div>
-      <div class="brief-item">
-        <p class="label">Solution</p>
-        <p class="brief-text"><strong>Pick a postcard, write, add two photos, seal it.</strong> The recipient sees it waiting, but can open it only after five days.</p>
-      </div>
-      <div class="brief-item">
-        <p class="label">Outcome</p>
-        <p class="brief-text">Live in 5 weeks. Early users said they put more thought into what they wrote. The wait itself is still untested.</p>
-      </div>
-    </section>
+    </div>
+  </section>
 
-    <figure class="case-cover">
-      <img src="images/hihello/hihello_mockup.webp" alt="HiHello mobile screens: landing, choosing a postcard, writing, adding photos, and the sealed envelope" width="3200" height="1520">
-    </figure>
-
-    <!-- 1. PROBLEM -->
-    <section class="cs" aria-labelledby="s-problem">
-      <header class="cs-head">
-        <p class="label" id="s-problem">Problem</p>
-        <p class="cs-summary">Messages are instant to send, and just as quick to forget.</p>
-      </header>
-      <div class="cs-body">
-        <p class="lede">How might we bring the intention and anticipation of physical letters into digital messaging, without bringing back the hassle of physical mail?</p>
-        <div class="compare">
-          <div class="compare-row"><span class="k">Instant message</span><ul class="steps"><li>Think</li><li>Type</li><li>Send</li><li>Read</li></ul></div>
-          <div class="compare-row"><span class="k">Physical letter</span><ul class="steps"><li>Go to the post office</li><li>Think</li><li>Write</li><li>Personalize</li><li>Seal</li><li>Send</li><li>Wait</li><li>Open</li></ul></div>
-          <div class="compare-row"><span class="k">HiHello</span><ul class="steps on"><li>Choose</li><li>Write</li><li>Personalize</li><li>Seal</li><li>Send</li><li>Wait</li><li>Open</li></ul></div>
-        </div>
-        <p>The goal isn't to make messaging slower. It's to make the waiting part of the experience.</p>
+  <!-- PROBLEM -->
+  <section class="slide" data-title="Problem">
+    <div class="wrap">
+      <div class="stack-head">
+        <p class="eyebrow" data-reveal><span class="num"></span>Problem</p>
+        <h2 class="slide-h" data-reveal>How might we bring the anticipation of a letter into messaging, without the hassle of mail?</h2>
       </div>
-    </section>
-
-    <!-- 2. EXPLORATION -->
-    <section class="cs" aria-labelledby="s-explore">
-      <header class="cs-head">
-        <p class="label" id="s-explore">Exploration</p>
-        <p class="cs-summary">I listed what makes a letter fun, then cut the parts that are just a chore.</p>
-      </header>
-      <div class="cs-body">
-        <p>Before opening Figma, I wrote down every part of sending a physical letter. Waiting for it to arrive, choosing a pretty card, thinking of the person while writing, adding photos: worth keeping. Going to the post office: cut. Then I sketched by hand to try a few ritual mechanics quickly.</p>
-        <div class="grid-2">
-          <figure class="figure on-white"><img loading="lazy" decoding="async" src="images/hihello/hihello_early_idea_gathering.webp" alt="Handwritten list: what's the fun of sending postcards" width="2182" height="1538"><figcaption>What's fun about sending postcards?</figcaption></figure>
-          <figure class="figure on-white"><img loading="lazy" decoding="async" src="images/hihello/hihello_early_sketches.webp" alt="Hand-drawn sketches of the envelope, postcard and photo pickers" width="2182" height="1538"><figcaption>First sketches of the envelope and pickers.</figcaption></figure>
-        </div>
+      <div class="stack-body compare">
+        <div class="compare-row" data-reveal><span class="k">Instant message</span><ul class="chips"><li>Think</li><li>Type</li><li>Send</li><li>Read</li></ul></div>
+        <div class="compare-row" data-reveal><span class="k">Physical letter</span><ul class="chips"><li>Go to the post office</li><li>Think</li><li>Write</li><li>Personalize</li><li>Seal</li><li>Send</li><li>Wait</li><li>Open</li></ul></div>
+        <div class="compare-row" data-reveal><span class="k">HiHello</span><ul class="chips on"><li>Choose</li><li>Write</li><li>Personalize</li><li>Seal</li><li>Send</li><li>Wait</li><li>Open</li></ul></div>
       </div>
-    </section>
+      <p class="frame-cap" data-reveal style="margin-top:20px">The goal isn't to make messaging slower. It's to make the waiting part of the experience.</p>
+    </div>
+  </section>
 
-    <!-- 3. PRINCIPLES -->
-    <section class="cs" aria-labelledby="s-principles">
-      <header class="cs-head">
-        <p class="label" id="s-principles">Principles</p>
-        <p class="cs-summary">Four rules decided which rituals earned their friction.</p>
-      </header>
-      <div class="cs-body">
-        <ul class="rows">
-          <li><span class="k">Sending is intentional</span><span class="v">It should feel like something you made, not another disposable message.</span></li>
-          <li><span class="k">Digital feels tangible</span><span class="v">Envelopes, postcards and photos borrow familiar physical cues.</span></li>
-          <li><span class="k">Personal, not decorated</span><span class="v">Choosing a card and adding photos make the letter feel like yours.</span></li>
-          <li><span class="k">Waiting is the product</span><span class="v">HiHello adds a delay on purpose instead of engineering it away.</span></li>
+  <!-- EXPLORATION -->
+  <section class="slide" data-title="Exploration">
+    <div class="wrap split split--wide">
+      <div class="media tiles">
+        <figure data-reveal="scale"><img class="zoom" loading="lazy" decoding="async" src="images/hihello/hihello_early_idea_gathering.webp" alt="Handwritten list: what's the fun of sending postcards" width="2182" height="1538" style="background:#fff"><figcaption>What's fun about sending postcards?</figcaption></figure>
+        <figure data-reveal="scale"><img class="zoom" loading="lazy" decoding="async" src="images/hihello/hihello_early_sketches.webp" alt="Hand-drawn sketches of the envelope, postcard and photo pickers" width="2182" height="1538" style="background:#fff"><figcaption>First sketches of the envelope and pickers.</figcaption></figure>
+      </div>
+      <div class="copy">
+        <p class="eyebrow" data-reveal><span class="num"></span>Exploration</p>
+        <h2 class="slide-h" data-reveal>I listed what makes a letter fun, then cut the parts that are just a chore.</h2>
+        <dl class="why" data-reveal>
+          <div><dt>Keep</dt><dd>Choosing a card, thinking of the person, adding photos, waiting.</dd></div>
+          <div><dt>Cut</dt><dd>The post office.</dd></div>
+          <div><dt>Rule</dt><dd>A ritual earns its friction only if it makes the letter feel more like yours.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICK A MOOD -->
+  <section class="slide" data-title="Pick a card">
+    <div class="wrap split split--flip split--wide">
+      <div class="media">
+        <div class="frame zoom" data-reveal="mask"><img loading="lazy" decoding="async" src="images/hihello/hihello_postcard_picker.webp" alt="Postcard picker with six styles next to the envelope preview" width="2400" height="1357" data-parallax></div>
+      </div>
+      <div class="copy">
+        <p class="eyebrow" data-reveal><span class="num"></span>Pick a card</p>
+        <h2 class="slide-h" data-reveal>Picking a card is picking a mood.</h2>
+        <dl class="why" data-reveal>
+          <div><dt>Choice</dt><dd>Six postcard styles I designed, not a card builder.</dd></div>
+          <div><dt>Why</dt><dd>Picking from six is quick. Designing your own would slow people down before they've written a word.</dd></div>
+          <div><dt>Also</dt><dd><strong>Two photos, max.</strong> A real letter can't hold twenty either.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEAL -->
+  <section class="slide" data-title="Seal it">
+    <div class="wrap split split--wide">
+      <div class="media">
+        <div class="frame zoom" data-reveal="mask"><img loading="lazy" decoding="async" src="images/hihello/hihello_to_be_shared.webp" alt="Sealed envelope with a link to share" width="2400" height="1361"></div>
+      </div>
+      <div class="copy">
+        <p class="eyebrow" data-reveal><span class="num"></span>Seal it</p>
+        <h2 class="slide-h" data-reveal>“Seal it,” not “send it.”</h2>
+        <dl class="why" data-reveal>
+          <div><dt>Choice</dt><dd>The last button says Seal. Once sealed, it can't be edited.</dd></div>
+          <div><dt>Why</dt><dd>The word brings back the finality of dropping a letter in a mailbox, so people write it like it counts.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE WAIT -->
+  <section class="slide" data-title="The wait">
+    <div class="wrap split split--flip split--wide">
+      <div class="media tiles">
+        <figure data-reveal="scale"><img class="zoom" loading="lazy" decoding="async" src="images/hihello/hihello_waiting.webp" alt="Locked envelope: you have mail, come back in 5 days" width="2400" height="1359"><figcaption><b>Days 1–4</b>Visible, locked</figcaption></figure>
+        <figure data-reveal="scale"><img class="zoom" loading="lazy" decoding="async" src="images/hihello/hihello_ready_to_open.webp" alt="Envelope ready to open" width="2400" height="1361"><figcaption><b>Day 5</b>Ready to open</figcaption></figure>
+        <figure data-reveal="scale" style="grid-column:1 / -1"><img class="zoom" loading="lazy" decoding="async" src="images/hihello/hihello_opened.webp" alt="Opened letter with photos and a Save as PDF button" width="2400" height="1361"><figcaption><b>Opened</b>By the recipient, and saveable as a PDF</figcaption></figure>
+      </div>
+      <div class="copy">
+        <p class="eyebrow" data-reveal><span class="num"></span>The wait</p>
+        <h2 class="slide-h" data-reveal>Visible, but out of reach.</h2>
+        <dl class="why" data-reveal>
+          <div><dt>Choice</dt><dd>The recipient sees the envelope waiting, but can't open it for five days.</dd></div>
+          <div><dt>Why</dt><dd>Showing it exists, but not what's inside, turns the delay into anticipation instead of a hidden message.</dd></div>
+          <div><dt>Then</dt><dd>They open it themselves, instead of just receiving it.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEEDBACK -->
+  <section class="slide slide--ink" data-title="Early feedback">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal><span class="num"></span>Early feedback · 3 friends, real letters</p>
+      <p class="statement" data-reveal style="margin-top:22px">“I sent my friends genuine messages that I thought about before writing.”</p>
+      <p class="statement-sub" data-reveal>Two of three described exactly the behaviour the rituals were designed for. The third asked for things I chose not to build yet.</p>
+      <div class="statement-cols">
+        <div data-reveal><span class="k">“I wish I could upload my own postcard”</span>A possible next feature. For now, six keeps choosing fast.</div>
+        <div data-reveal><span class="k">“I hope there's an actual domain”</span>Not yet. No paid domain before the idea is proven.</div>
+        <div data-reveal><span class="k">Nobody mentioned</span>The wait itself. That's the part still unproven.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPEN QUESTIONS -->
+  <section class="slide" data-title="Open questions">
+    <div class="wrap split">
+      <div class="copy" style="grid-column:1 / span 6">
+        <p class="eyebrow" data-reveal><span class="num"></span>Open questions</p>
+        <h2 class="slide-h" data-reveal>The five-day wait is a bet, not a finding.</h2>
+        <p data-reveal>I didn't research five days specifically. Four people is too few to answer any of these:</p>
+      </div>
+      <div class="copy" style="grid-column:8 / span 5">
+        <ul class="quote-list" data-reveal>
+          <li>Does the wait create anticipation, or just frustration?</li>
+          <li>Is five days too long? Would 24 hours feel more natural?</li>
+          <li>Does the recipient understand <em>why</em> they wait?</li>
+          <li>Does anticipation make the letter mean more once opened?</li>
         </ul>
+        <dl class="why" data-reveal>
+          <div><dt>Next test</dt><dd>A/B delay lengths (24 h, 5 days, 14 days) with real senders and recipients.</dd></div>
+        </dl>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 4. THE RITUAL -->
-    <section class="cs" aria-labelledby="s-ritual">
-      <header class="cs-head">
-        <p class="label" id="s-ritual">The experience</p>
-        <p class="cs-summary">Choose, write, seal, wait, open. Each step borrows from a real letter.</p>
-      </header>
-      <div class="cs-body">
-        <p class="h3">Start with one person</p>
-        <p>The landing page has one message and one action. Before writing anything, you're already asked to think of someone.</p>
-        <figure class="figure"><img loading="lazy" decoding="async" src="images/hihello/hihello_landing_page.webp" alt="HiHello landing page: share your feelings and thoughts with anyone you love, with a Let's write button" width="2400" height="1357"></figure>
-
-        <p class="h3">Picking a card is picking a mood</p>
-        <p>I designed all six postcard styles and the photo frames in Figma. Choosing one stands in for choosing stationery before you write. It's a short, fixed list on purpose: picking from six is quick, while designing your own card would slow people down before they've written a word.</p>
-        <figure class="figure"><img loading="lazy" decoding="async" src="images/hihello/hihello_postcard_picker.webp" alt="Postcard picker with six styles next to the envelope preview" width="2400" height="1357"></figure>
-
-        <p class="h3">Two photos, on purpose</p>
-        <p>A physical letter can't hold twenty pictures either.</p>
-        <figure class="figure"><img loading="lazy" decoding="async" src="images/hihello/hihello_writing_view.webp" alt="Writing view with two photos added to the envelope" width="2400" height="1363"></figure>
-
-        <p class="h3">"Seal it," not "send it"</p>
-        <p>The final action is sealing the letter. The word brings back the finality of dropping something in a mailbox: once it's sealed, it can't be edited. You then share a link with the person.</p>
-        <figure class="figure"><img loading="lazy" decoding="async" src="images/hihello/hihello_to_be_shared.webp" alt="Sealed envelope with a link to share" width="2400" height="1361"></figure>
-
-        <p class="h3">Visible, but out of reach</p>
-        <p>The recipient sees that an envelope is waiting, but can't open it. Showing that it exists, but not what's inside, is what turns the delay into anticipation instead of a hidden message.</p>
-        <div class="grid-2">
-          <figure class="figure"><img loading="lazy" decoding="async" src="images/hihello/hihello_waiting.webp" alt="Locked envelope: you have mail, come back in 5 days" width="2400" height="1359"><figcaption>Days 1–4: locked.</figcaption></figure>
-          <figure class="figure"><img loading="lazy" decoding="async" src="images/hihello/hihello_ready_to_open.webp" alt="Envelope ready to open" width="2400" height="1361"><figcaption>Day 5: ready to open.</figcaption></figure>
+  <!-- RESULTS -->
+  <section class="slide" data-title="Results">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal><span class="num"></span>Results &amp; reflection</p>
+      <h2 class="slide-h" data-reveal>Designed, coded and deployed solo.</h2>
+      <div class="results">
+        <div class="stats" data-reveal>
+          <div><div class="n" data-count="5">5</div><div class="t">weeks from idea to live</div></div>
+          <div><div class="n" data-count="6">6</div><div class="t">postcard styles and photo frames, designed in Figma</div></div>
+          <div><div class="n" data-count="4">4</div><div class="t">people using it so far</div></div>
         </div>
-
-        <p class="h3">Opening it yourself</p>
-        <p>When the wait ends, the recipient opens the envelope themselves instead of just receiving a message, and can save the letter as a PDF.</p>
-        <figure class="figure"><img loading="lazy" decoding="async" src="images/hihello/hihello_opened.webp" alt="Opened letter with photos and a Save as PDF button" width="2400" height="1361"></figure>
-      </div>
-    </section>
-
-    <!-- EARLY FEEDBACK -->
-    <section class="cs" aria-labelledby="s-feedback">
-      <header class="cs-head">
-        <p class="label" id="s-feedback">Early feedback</p>
-        <p class="cs-summary">Friends said they put more thought into what they wrote, which is the behaviour I designed for.</p>
-      </header>
-      <div class="cs-body">
-        <p>Three friends used HiHello to write real letters. Two described exactly what the rituals were meant to do: make sending feel deliberate.</p>
-        <ul class="quotes">
-          <li><q>This is so fun to play with. I sent my friends genuine messages that I thought about before writing.</q><span class="src">Friend, first-time user</span></li>
-          <li><q>I've never written letters to my friends before, but as I was writing I really put my thought into it.</q><span class="src">Friend, first-time user</span></li>
-          <li><q>I hope there's an actual domain for this, and I wish I could upload my own postcard designs.</q><span class="src">Friend, first-time user</span></li>
-        </ul>
-        <ul class="rows">
-          <li><span class="k">Custom domain</span><span class="v">Not yet. It runs on a free Cloudflare address while it's an experiment, so I'm not paying for a domain before it's proven.</span></li>
-          <li><span class="k">Upload your own postcard</span><span class="v">A possible next feature. For now the fixed set keeps choosing fast, but people who want to personalize further may value it.</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 5. THE BET -->
-    <section class="cs" aria-labelledby="s-bet">
-      <header class="cs-head">
-        <p class="label" id="s-bet">Open questions</p>
-        <p class="cs-summary">The five-day wait is a hypothesis, not a finding.</p>
-      </header>
-      <div class="cs-body">
-        <p>To be upfront: I didn't do research to validate five days specifically. It's an intentional product experiment. The feedback above is encouraging about the writing, but none of it is about the wait itself, and four people (my friends and me) is too few to answer any of these:</p>
-        <ul class="rows plain">
-          <li><span class="v">Does the wait create anticipation, or just frustration?</span></li>
-          <li><span class="v">Is five days too long? Would 24 hours feel more natural?</span></li>
-          <li><span class="v">Does the recipient understand <em>why</em> they have to wait?</span></li>
-          <li><span class="v">Does anticipation actually make the letter feel more meaningful once it's opened?</span></li>
-        </ul>
-        <div class="callout">
-          <p class="label">What I'd test next</p>
-          <p>A simple A/B comparison of delay lengths (24 hours, 5 days, 14 days) with real senders and recipients, to see whether the wait makes a letter land differently or just annoys people.</p>
+        <div class="lesson" data-reveal>
+          <p class="k">What I learned</p>
+          <p>Designing friction on purpose needs the same evidence as removing it. With more time, I'd test the wait with a larger group before adding anything.</p>
+        </div>
+        <div class="next-steps" data-reveal>
+          <p class="k">Build</p>
+          <ul>
+            <li>Responsive web app with a small backend API</li>
+            <li>Claude Code to speed up front-end work; every interaction decision mine</li>
+            <li><a href="https://hihello.hi862.workers.dev" target="_blank" rel="noopener">Send a letter on HiHello ↗</a></li>
+          </ul>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 6. BUILD -->
-    <section class="cs" aria-labelledby="s-build">
-      <header class="cs-head">
-        <p class="label" id="s-build">Build</p>
-        <p class="cs-summary">Designed, coded and deployed solo, end to end.</p>
-      </header>
-      <div class="cs-body">
-        <p>I designed HiHello in Figma and built it as a responsive web app for mobile and desktop, with a small backend API, deployed on a free Cloudflare Workers address. I used Claude Code to move faster through front-end implementation, while making every interaction and layout decision myself.</p>
-        <ul class="steps"><li>Figma</li><li>HTML, CSS, JS</li><li>Backend API</li><li>Cloudflare</li><li>Live</li></ul>
-        <p><a href="https://hihello.hi862.workers.dev" class="btn btn-line" target="_blank" rel="noopener">Send a letter on HiHello ↗</a></p>
-      </div>
-    </section>
-
-    <!-- 7. REFLECTION -->
-    <section class="cs" aria-labelledby="s-reflect">
-      <header class="cs-head">
-        <p class="label" id="s-reflect">Reflection</p>
-        <p class="cs-summary">Designing friction on purpose, when most of my work removes it.</p>
-      </header>
-      <div class="cs-body">
-        <p class="reflection-text">The five-day wait is a bet, and if I had more time, I would test it with a larger group of users.</p>
-      </div>
-    </section>
-  </div>
-
-  <div class="wrap">
-    <a class="case-next" href="fitoday.html">
-      <span class="label">Back to the first case study</span>
-      <span class="case-next-title">Fitoday</span>
-    </a>
-  </div>
+  <section class="slide slide--next" data-title="Next">
+    <div class="wrap">
+      <a class="case-next" href="fitoday.html" data-reveal>
+        <span class="label">Back to the first case study</span>
+        <span class="case-next-title">Fitoday</span>
+      </a>
+    </div>
+  </section>
 </main>
 
 <footer class="footer">

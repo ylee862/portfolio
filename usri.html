@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="snap">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,8 +7,8 @@
 <meta name="description" content="Student well-being app case study: UX research and design for a self-assessment and skill-building app, from a UX research internship." />
 <meta property="og:title" content="Student Well-being App | Yedam Lee" />
 <meta property="og:description" content="UX research and design for a student well-being app that builds skills instead of just logging feelings." />
-<meta property="og:image" content="https://ylee862.github.io/portfolio/images/usri/usri_hero_section.webp" />
-<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<meta property="og:image" content="https://ylee862.github.io/portfolio/images/usri/usri_hero_no_text.webp" />
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -31,213 +31,317 @@
 </header>
 
 <main id="content">
-  <div class="wrap case-top">
-    <div class="case-crumbs"><a href="index.html#work">← All work</a><span>Case study 02 / 04</span></div>
-    <h1 class="case-title case-title--long">Student Well&#8209;being App</h1>
 
-    <div class="case-intro">
-      <p class="case-statement">A student well-being app that goes beyond logging feelings. A short self-assessment finds which of three research-backed competencies a student is weakest in, then a structured path helps them build it. During my internship I owned the research, journey maps and design, with senior UX designers reviewing each round.</p>
-      <dl class="details">
-        <div class="details-row"><dt>Role</dt><dd>UX researcher &amp; designer (intern)</dd></div>
-        <div class="details-row"><dt>Owned</dt><dd>Research, journey maps, UX and Figma design</dd></div>
-        <div class="details-row"><dt>Timeline</dt><dd>17 weeks, summer 2025</dd></div>
-        <div class="details-row"><dt>Team</dt><dd>Senior UX designers (review), education faculty, senior developers</dd></div>
-        <div class="details-row"><dt>Methods</dt><dd>Literature review, surveys, journey mapping, think-aloud testing</dd></div>
-        <div class="details-row"><dt>Status</dt><dd>Designed in 2025; I built most of the backend until Jun 2026</dd></div>
+  <!-- COVER -->
+  <section class="slide slide--cover" data-title="Overview">
+    <div class="wrap">
+      <div class="case-crumbs" data-reveal="fade"><a href="index.html#work">← All work</a><span>Case study 02 / 04</span></div>
+      <div class="cover-head">
+        <h1 class="cover-title cover-title--long" data-reveal="line"><span>Student Well&#8209;being App</span></h1>
+        <p class="cover-line" data-reveal>Most well-being apps ask students how they feel. This one finds the skill they're weakest in, then helps them build it.</p>
+      </div>
+      <div class="stage stage--usri" data-reveal="scale" style="margin-top:clamp(28px,5vh,48px)">
+        <span class="chip">Abstracted · final UI under NDA</span>
+        <span class="gtag" style="left:20.5%;top:9%">One goal at a time</span>
+        <span class="gtag" style="left:50%;top:5%">Weakest competency first</span>
+        <span class="gtag" style="left:79.5%;top:9%">Monthly reflection</span>
+        <div class="gphone" data-reveal="rise">
+          <div class="gscr">
+            <div class="gb h w55"></div>
+            <div class="gcard"></div>
+            <div class="gb w40"></div>
+            <div class="gdots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="gcard soft short"></div>
+            <div class="gcard pale short"></div>
+            <div class="gtab"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="gphone is-tall" data-reveal="rise">
+          <div class="gscr">
+            <div class="gb h w70"></div>
+            <div class="gb w40"></div>
+            <div class="grings"><i></i><i></i><i></i></div>
+            <div class="gb w55"></div>
+            <div class="glevel"><i class="on"></i><i class="on"></i><i></i></div>
+            <div class="gchart"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><polyline points="4,22 18,40 30,52 46,30 58,38 72,20 86,26 96,14" fill="none" stroke="#8A4A1E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="gb w70"></div>
+            <div class="gtab"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="gphone" data-reveal="rise">
+          <div class="gscr" style="padding-top:44cqw">
+            <div class="gb h w85" style="margin:0 auto"></div>
+            <div class="gb h w70" style="margin:0 auto"></div>
+            <div class="gbtn" style="margin-top:8cqw"></div>
+            <div class="gcircle"></div>
+            <div class="gtab"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+      <dl class="meta" data-reveal>
+        <div><dt>Role</dt><dd>UX research &amp; design intern, then backend developer</dd></div>
+        <div><dt>Timeline</dt><dd>17 weeks design (2025) + 10 months build</dd></div>
+        <div><dt>Team</dt><dd>Senior UX designers, education faculty, developers</dd></div>
+        <div><dt>Outcome</dt><dd>13 of 18 students: it would support their well-being</dd></div>
       </dl>
     </div>
+  </section>
 
-    <section class="brief" aria-label="Project at a glance">
-      <div class="brief-item">
-        <p class="label">Problem</p>
-        <p class="brief-text">Well-being apps help students log how they feel, but none build all three competencies behind well-being, or find which one a student is weakest in.</p>
+  <!-- AT A GLANCE + NDA -->
+  <section class="slide" data-title="At a glance">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal><span class="num"></span>At a glance</p>
+      <h2 class="slide-h" data-reveal>I turned an academic framework into something an app could score, then cut the prototype back when it lost its purpose.</h2>
+      <div class="glance">
+        <div data-reveal><p class="k">Problem</p><p>Well-being apps log feelings, but none find which skill a student lacks, or help build it.</p></div>
+        <div data-reveal><p class="k">What I did</p><p><strong>Owned the research, journey maps and design</strong>, then coded most of the backend for 10 months.</p></div>
+        <div data-reveal><p class="k">Result</p><p><strong>72%</strong> of 18 tested students said it would support their daily well-being.</p></div>
+        <div data-reveal><p class="k">What went wrong</p><p>Our first full prototype did too much. A tester said it had “lost its purpose”. We cut back to the core.</p></div>
       </div>
-      <div class="brief-item">
-        <p class="label">Solution</p>
-        <p class="brief-text"><strong>A short self-assessment finds the weakest of three research-backed competencies.</strong> Goals and real-life challenges build it, and reflection tracks the level, until all three are competent.</p>
+      <div class="nda" data-reveal>
+        <p class="k">How I show this under NDA</p>
+        <ul>
+          <li>Final screens are abstracted: layout and hierarchy, no real content</li>
+          <li>Flows are shown as diagrams, not screenshots</li>
+          <li>Research, framework and testing artifacts are my own work</li>
+          <li>Happy to talk through the final screens in an interview, where the NDA allows</li>
+        </ul>
       </div>
-      <div class="brief-item">
-        <p class="label">Outcome</p>
-        <p class="brief-text">Tested with 18 students: 13 said it would support their daily well-being. Design complete; backend handed off Jun 2026.</p>
-      </div>
-    </section>
+    </div>
+  </section>
 
-    <figure class="case-cover">
-      <img src="images/usri/usri_hero_no_text.webp" alt="Blurred screens of the student well-being app; the final UI is confidential" width="1860" height="1309">
-      <figcaption class="figcap">The final UI is confidential, so it's blurred here and the flows are shown as diagrams.</figcaption>
-    </figure>
-
-    <!-- 1. PROBLEM -->
-    <section class="cs" aria-labelledby="s-problem">
-      <header class="cs-head">
-        <p class="label" id="s-problem">Problem</p>
-        <p class="cs-summary">Well-being apps help students reflect, but never guide them to be fully competent in the skill they need to build.</p>
-      </header>
-      <div class="cs-body">
-        <p class="lede">Research links student well-being to three competencies: emotion regulation, resilience & adaptability and social support. Existing apps offer exercises and advice, but none cover all three, find which one a student lacks, or measure it improving.</p>
-        <div class="facts">
-          <div><div class="n">37%</div><div class="t">of US college students report moderate to severe depression symptoms (Healthy Minds Study, 2024–25)</div></div>
-          <div><div class="n">90 trials</div><div class="t">with 11,652 people aged 14–24: when emotion regulation improved, depression and anxiety went down (Daros et al., 2021)</div></div>        </div>
-        <ul class="quotes">
+  <!-- PROBLEM -->
+  <section class="slide" data-title="Problem">
+    <div class="wrap split split--wide">
+      <div class="media">
+        <div class="frame zoom" data-reveal="mask"><img loading="lazy" decoding="async" src="images/usri/usri_gap.webp" alt="Comparison of Headspace, BetterHelp, I Am Sober and our app on assessing the user, student focus, and naming the skill to build; only our app names the weakest of three competencies" width="2400" height="1700"></div>
+        <p class="frame-cap" data-reveal>Competitive scan: assessment exists, skill-building doesn't.</p>
+      </div>
+      <div class="copy">
+        <p class="eyebrow" data-reveal><span class="num"></span>Problem</p>
+        <h2 class="slide-h" data-reveal>Students can log how they feel. Nothing helps them get better at it.</h2>
+        <p data-reveal>Research links student well-being to three competencies. Existing apps offer exercises and advice, but none cover all three, find the one a student lacks, or measure it improving.</p>
+        <div class="stats" data-reveal>
+          <div><div class="n" data-count="37" data-suffix="%">37%</div><div class="t">of US college students report moderate to severe depression symptoms</div></div>
+        </div>
+        <ul class="quote-list" data-reveal>
           <li><q>Rating my mood feels pointless when nothing changes after.</q><span class="src">Pre-survey, student</span></li>
-          <li><q>The app I'm using is suggesting me tasks to do but I am unsure if that will actually help.</q><span class="src">Pre-survey, student</span></li>
         </ul>
-        <figure class="figure"><img loading="lazy" decoding="async" src="images/usri/usri_gap.webp" alt="Comparison of Headspace, BetterHelp, I Am Sober and our app on assessing the user, student focus, and naming the skill to build; only our app names the weakest of three competencies" width="2400" height="1700"><figcaption>Competitive scan: assessment exists, skill-building doesn't.</figcaption></figure>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 2. USERS -->
-    <section class="cs" aria-labelledby="s-users">
-      <header class="cs-head">
-        <p class="label" id="s-users">Who it's for</p>
-        <p class="cs-summary">Students who already notice they're struggling, but don't know what to do next.</p>
-      </header>
-      <div class="cs-body">
-        <p>Jenna is a burnt-out fourth-year student who knows something is off. Michael is a first-year balancing work and school who doesn't know where to start. Both need a starting point more than another place to record how they feel.</p>
-        <figure class="figure"><img loading="lazy" decoding="async" src="images/usri/usri_persona.webp" alt="Personas: Jenna Andrews, an emotionally burnt-out fourth-year student, and Michael Lee, a stressed first-year balancing work and school" width="3797" height="1619"><figcaption>Jenna, a burnt-out fourth-year student, and Michael, a first-year balancing work and school.</figcaption></figure>
+  <!-- USERS -->
+  <section class="slide" data-title="Who it's for">
+    <div class="wrap split split--flip split--wide">
+      <div class="media">
+        <div class="frame zoom" data-reveal="mask"><img loading="lazy" decoding="async" src="images/usri/usri_persona.webp" alt="Personas: Jenna Andrews, an emotionally burnt-out fourth-year student, and Michael Lee, a stressed first-year balancing work and school" width="3797" height="1619"></div>
       </div>
-    </section>
-
-    <!-- 3. FIRST PIVOT -->
-    <section class="cs" aria-labelledby="s-pivot1">
-      <header class="cs-head">
-        <p class="label" id="s-pivot1">First pivot</p>
-        <p class="cs-summary">We started as a sleep app. Going back to the research widened our focus.</p>
-      </header>
-      <div class="cs-body">
-        <p>The project began as a sleep app. Sleep felt like the obvious, safe lever for student well-being, and we designed as far as a full sitemap. Then our professor asked us to go back to the research, and the literature review changed the picture: sleep only explained part of it. Emotion regulation, resilience and social support mattered just as much.</p>
-        <p>Sleep tracking was also already crowded, so on its own it wouldn't have closed the gap we'd found. We moved the focus to the three competencies and kept sleep alongside them for now.</p>
-        <figure class="figure on-white"><img loading="lazy" decoding="async" src="images/usri/usri_sitemap.webp" alt="Sitemap for the original sleep app direction" width="1929" height="883"><figcaption>The sitemap for the original sleep app, before the research widened our focus.</figcaption></figure>
+      <div class="copy">
+        <p class="eyebrow" data-reveal><span class="num"></span>Who it's for</p>
+        <h2 class="slide-h" data-reveal>Students who know something's off, but not what to do next.</h2>
+        <p data-reveal>Jenna is a burnt-out fourth-year. Michael is a first-year balancing work and school. Both need a starting point more than another place to record how they feel.</p>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 4. INSIGHT -->
-    <section class="cs" aria-labelledby="s-insight">
-      <header class="cs-head">
-        <p class="label" id="s-insight">Insight</p>
-        <p class="cs-summary">Students don't need another journal. They need guided practice in three skills.</p>
-      </header>
-      <div class="cs-body">
-        <p>The literature review pointed to three competencies as the real drivers of student well-being. Logging a feeling builds none of them, but guided practice can.</p>
-        <ul class="rows">
-          <li><span class="k">Emotion regulation</span><span class="v">Noticing and managing your emotions before they build up.</span></li>
-          <li><span class="k">Resilience &amp; adaptability</span><span class="v">Managing time and stress, and recovering from setbacks.</span></li>
-          <li><span class="k">Social support &amp; relationships</span><span class="v">Communicating clearly and feeling safe to reach out.</span></li>
-        </ul>
-        <p>Before designing any screens, I broke each competency into measurable skills, defined three levels of progress for each one from the literature, and mapped every skill to an app feature. That turned an academic framework into something the app could score and build on.</p>
-        <figure class="figure"><img loading="lazy" decoding="async" src="images/usri/usri_framework.webp" alt="Framework: three competencies, each with two skills and supporting sources, mapped to app features; every skill is scored as developing, competent or exemplary" width="2400" height="1600"><figcaption>The framework, built from peer-reviewed sources and mapped to app features.</figcaption></figure>
+  <!-- FIRST PIVOT -->
+  <section class="slide" data-title="First pivot">
+    <div class="wrap split split--wide">
+      <div class="media">
+        <div class="frame white zoom" data-reveal="mask"><img loading="lazy" decoding="async" src="images/usri/usri_sitemap.webp" alt="Sitemap for the original sleep app direction" width="1929" height="883"></div>
+        <p class="frame-cap" data-reveal>The sitemap for the original sleep app.</p>
       </div>
-    </section>
-
-    <!-- 5. STRUCTURE -->
-    <section class="cs" aria-labelledby="s-structure">
-      <header class="cs-head">
-        <p class="label" id="s-structure">The experience</p>
-        <p class="cs-summary">Start with the weakest competency. Build it until it's competent.</p>
-      </header>
-      <div class="cs-body">
-        <p>A short self-assessment surfaces the competency a student is weakest in. Personal goals and guided challenges they apply in real life build it, and monthly reflection measures their level. Students can work on several competencies at once or switch over time. The goal is to be competent in all three.</p>
-        <figure class="figure"><video src="images/usri/usri_loop.mp4" poster="images/usri/usri_loop.webp" autoplay muted loop playsinline preload="metadata" width="2400" height="1520" aria-label="Animated diagram: self-assessment leads to the weakest competency, which feeds a loop of personal goal, guided challenge and monthly reflection; the competency level rises from developing to competent to exemplary"></video><figcaption>The experience, shown as a diagram since the final UI is confidential.</figcaption></figure>
-        <figure class="figure on-white"><img loading="lazy" decoding="async" src="images/usri/usri_low_fidelity_prototype.webp" alt="Wireframes and low-fidelity prototype screens" width="1899" height="1295"><figcaption>Wireframes (top) and the low-fidelity prototype (bottom).</figcaption></figure>
+      <div class="copy">
+        <p class="eyebrow" data-reveal><span class="num"></span>First pivot</p>
+        <h2 class="slide-h" data-reveal>We started as a sleep app. The research said sleep was only part of it.</h2>
+        <dl class="why" data-reveal>
+          <div><dt>Choice</dt><dd>Move from sleep to three competencies: emotion regulation, resilience and social support.</dd></div>
+          <div><dt>Why</dt><dd>The literature review showed sleep explained only part of well-being, and sleep tracking was already crowded.</dd></div>
+          <div><dt>Cost</dt><dd>A full sitemap. Sleep stayed as a supporting feature for now.</dd></div>
+        </dl>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 6. TESTING -->
-    <section class="cs" aria-labelledby="s-test">
-      <header class="cs-head">
-        <p class="label" id="s-test">Testing</p>
-        <p class="cs-summary">We measured whether students thought differently about their emotions, not just whether they finished tasks.</p>
-      </header>
-      <div class="cs-body">
-        <p>Each session combined a pre-survey, a think-aloud walkthrough and a post-survey. We then grouped what we heard into what confused people, what worked and what to change.</p>
-        <div class="facts">
-          <div><div class="n">18</div><div class="t">students in a round of user testing</div></div>
-          <div><div class="n">72%</div><div class="t">(13 of 18) said the reflection experience would support their daily well-being</div></div>
+  <!-- FRAMEWORK -->
+  <section class="slide" data-title="Framework">
+    <div class="wrap split split--flip split--wide">
+      <div class="media">
+        <div class="frame zoom" data-reveal="mask"><img loading="lazy" decoding="async" src="images/usri/usri_framework.webp" alt="Framework: three competencies, each with two skills and supporting sources, mapped to app features; every skill is scored as developing, competent or exemplary" width="2400" height="1600" data-parallax></div>
+      </div>
+      <div class="copy">
+        <p class="eyebrow" data-reveal><span class="num"></span>Framework</p>
+        <h2 class="slide-h" data-reveal>Before any screens, I made the research measurable.</h2>
+        <p data-reveal>I broke each competency into skills, defined three levels of progress for each from the literature, and mapped every skill to a feature.</p>
+        <dl class="why" data-reveal>
+          <div><dt>Why</dt><dd>An app can't build “resilience”. It can score a skill, suggest a challenge, and show the level moving.</dd></div>
+          <div><dt>Result</dt><dd>The framework became the spec: every screen traces back to a skill.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="slide" data-title="The experience">
+    <div class="wrap">
+      <div class="stack-head stack-head--center">
+        <p class="eyebrow" data-reveal><span class="num"></span>The experience</p>
+        <h2 class="slide-h" data-reveal>Start with the weakest competency. Build it until it's competent.</h2>
+        <p data-reveal>A short self-assessment picks the starting point. Goals and real-life challenges build it, and monthly reflection measures the level.</p>
+      </div>
+      <div class="stack-body">
+        <div class="frame" data-reveal="mask" style="max-width:980px"><video src="images/usri/usri_loop.mp4" poster="images/usri/usri_loop.webp" autoplay muted loop playsinline preload="metadata" width="2400" height="1520" aria-label="Animated diagram: self-assessment leads to the weakest competency, which feeds a loop of personal goal, guided challenge and monthly reflection; the competency level rises from developing to competent to exemplary"></video></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTING -->
+  <section class="slide" data-title="Testing">
+    <div class="wrap split split--wide">
+      <div class="media">
+        <div class="frame zoom" data-reveal="mask"><img loading="lazy" decoding="async" src="images/usri/usri_testing_analysis.webp" alt="Testing analysis board with sticky notes under confusion points, what worked and what to change" width="2400" height="1440"></div>
+        <p class="frame-cap" data-reveal>Pre-survey, think-aloud, post-survey, then grouped into confused / worked / change.</p>
+      </div>
+      <div class="copy">
+        <p class="eyebrow" data-reveal><span class="num"></span>Testing</p>
+        <h2 class="slide-h" data-reveal>We measured whether students thought differently, not just whether they finished tasks.</h2>
+        <div class="stats" data-reveal>
+          <div><div class="n" data-count="18">18</div><div class="t">students tested</div></div>
+          <div><div class="n" data-count="72" data-suffix="%">72%</div><div class="t">said it would support their daily well-being</div></div>
         </div>
-        <ul class="rows">
-          <li><span class="k">Asking “why” worked</span><span class="v">“I liked that it asked why, not just how I felt.”<span class="muted">Another student said they actually stopped and thought about their week.</span></span></li>
-          <li><span class="k">Jargon got in the way</span><span class="v">“I wasn't sure what ‘competency’ meant at first.”</span></li>
-          <li><span class="k">Too much at once</span><span class="v">“Too many options on the first screen.”<span class="muted">This was the first sign of the bigger problem below.</span></span></li>
-        </ul>
-        <figure class="figure"><img loading="lazy" decoding="async" src="images/usri/usri_testing_analysis.webp" alt="Testing analysis board with sticky notes under confusion points, what worked and what to change" width="2400" height="1440"><figcaption>Testing analysis: confusion points, what worked, what to change.</figcaption></figure>
+        <dl class="why" data-reveal>
+          <div><dt>Worked</dt><dd>“I liked that it asked why, not just how I felt.”</dd></div>
+          <div class="miss"><dt>Failed</dt><dd>“Competency” was jargon, and the first screen had too many options.</dd></div>
+        </dl>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 7. SECOND PIVOT -->
-    <section class="cs" aria-labelledby="s-pivot2">
-      <header class="cs-head">
-        <p class="label" id="s-pivot2">Second pivot</p>
-        <p class="cs-summary">Testing showed we had added too much. We cut back to the core.</p>
-      </header>
-      <div class="cs-body">
-        <div class="callout">
-          <p class="label">The comment that stopped the team</p>
-          <p class="pull">"This feels like it's lost its purpose. I don't even understand what the app is about."</p>
-          <p>Our first full prototype still put sleep scheduling at the centre, alongside multiple tracking views, detailed progress analytics and several features running in parallel. We re-read the literature review against our original goal. Most of what we'd added didn't serve it, so we cut it, and moved sleep tracking and its analytics to a later version, once the core app is stable.</p>
-          <p>I then redesigned the home screen around the student's competency level, goals and recommended challenges, so the app's purpose is clear the moment it opens.</p>
+  <!-- SECOND PIVOT -->
+  <section class="slide slide--ink" data-title="Second pivot">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal><span class="num"></span>Second pivot · the comment that stopped the team</p>
+      <p class="statement" data-reveal style="margin-top:22px">“This feels like it's lost its purpose. I don't even understand what the app is about.”</p>
+      <p class="statement-sub" data-reveal>Our first full prototype still put sleep scheduling at the centre, with tracking views, analytics and several features running in parallel. We re-read the research against our goal and cut what didn't serve it.</p>
+      <div class="statement-cols">
+        <div data-reveal><span class="k">Cut</span>Sleep scheduling, extra tracking views, detailed analytics</div>
+        <div data-reveal><span class="k">Moved to later</span>Sleep tracking, once the core is stable</div>
+        <div data-reveal><span class="k">Kept</span>Assessment → goal → challenge → reflection</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REFOCUSED HOME (abstracted before/after) -->
+  <section class="slide" data-title="Refocused home">
+    <div class="wrap split split--wide">
+      <div class="media">
+        <div class="stage stage--ba" data-reveal="scale">
+          <span class="chip">Abstracted · NDA</span>
+          <span class="ba-label" style="left:30%">Before<span>six things compete</span></span>
+          <span class="ba-label" style="left:70%">After<span>one level, one goal, one challenge</span></span>
+          <span class="ba-arrow" aria-hidden="true">→</span>
+          <div class="gphone" data-reveal="rise">
+            <div class="gscr busy">
+              <div class="gb h w55"></div>
+              <div class="gdots"><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i></div>
+              <div class="gchart" style="height:22cqw"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><polyline points="4,40 20,30 34,44 50,20 66,36 82,18 96,28" fill="none" stroke="#8A4A1E" stroke-width="2.4"/></svg></div>
+              <div class="gcard pale"></div>
+              <div class="gcard soft"></div>
+              <div class="gcard"></div>
+              <div class="gcard pale"></div>
+              <div class="gtab"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="gphone" data-reveal="rise">
+            <div class="gscr">
+              <div class="gb h w55"></div>
+              <div class="grings"><i></i><i style="opacity:.25"></i><i style="opacity:.25"></i></div>
+              <div class="glevel"><i class="on"></i><i></i><i></i></div>
+              <div class="gcard"></div>
+              <div class="gcard soft"></div>
+              <div class="gtab"><i></i><i></i><i></i></div>
+            </div>
+          </div>
         </div>
       </div>
-    </section>
-
-    <!-- 8. SYSTEM -->
-    <section class="cs" aria-labelledby="s-system">
-      <header class="cs-head">
-        <p class="label" id="s-system">Visual system</p>
-        <p class="cs-summary">A style guide kept 100+ screens consistent, and calmer than the first draft.</p>
-      </header>
-      <div class="cs-body">
-        <p>A style guide of colour palette and icon set, so every screen followed the same rules for colour, type and icons. We also moved from the navy low-fidelity look to warmer, calmer colours that suit the subject.</p>
-        <figure class="figure on-white" style="max-width:520px;"><img loading="lazy" decoding="async" src="images/usri/usri_styleguide.webp" alt="Style guide: logo, warm brown palette and typography scale" width="2400" height="1200"></figure>
+      <div class="copy">
+        <p class="eyebrow" data-reveal><span class="num"></span>Refocused home</p>
+        <h2 class="slide-h" data-reveal>I redesigned the home screen so the purpose is clear the moment it opens.</h2>
+        <dl class="why" data-reveal>
+          <div><dt>Choice</dt><dd>Lead with the student's competency level, then their one goal and a recommended challenge.</dd></div>
+          <div><dt>Why</dt><dd>Testers didn't know where to start. The home screen should answer “what do I do today?”</dd></div>
+          <div><dt>Result</dt><dd>One clear path on the screen that used to hold six.</dd></div>
+        </dl>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 9. STATUS -->
-    <section class="cs" aria-labelledby="s-build">
-      <header class="cs-head">
-        <p class="label" id="s-build">Building it</p>
-        <p class="cs-summary">After the internship, I spent 10 months turning my own designs into a working backend.</p>
-      </header>
-      <div class="cs-body">
-        <ul class="rows">
-          <li><span class="k">Backend</span><span class="v">Coded most of the backend in Python and MongoDB on a 3-person team, building every API endpoint the screens depended on.</span></li>
-          <li><span class="k">Design intent in code</span><span class="v">Weekly reviews with senior developers and senior UX designers kept the build matched to the approved flows.</span></li>
-          <li><span class="k">Handoff</span><span class="v">Handed the backend to a senior developer to add the AI reflection chatbot students asked for in testing.</span></li>
-        </ul>
+  <!-- VISUAL SYSTEM -->
+  <section class="slide" data-title="Visual system">
+    <div class="wrap split split--flip split--wide">
+      <div class="media">
+        <div class="frame zoom" data-reveal="mask"><img loading="lazy" decoding="async" src="images/usri/usri_styleguide.webp" alt="Style guide: logo, warm brown palette and typography scale" width="2400" height="1200"></div>
       </div>
-    </section>
-
-    <section class="cs" aria-labelledby="s-status">
-      <header class="cs-head">
-        <p class="label" id="s-status">Status</p>
-        <p class="cs-summary">Research, design and the backend are done; I handed off in Jun 2026.</p>
-      </header>
-      <div class="cs-body">
-        <ul class="rows">
-          <li><span class="k">Done</span><span class="v">Research, design, a round of testing with 18 students, and the backend API (handed off Jun 2026).</span></li>
-          <li><span class="k">Handed off</span><span class="v">A senior developer took over the backend to add the chatbot.</span></li>
-          <li><span class="k">Shared</span><span class="v">Presented at a research-focused virtual conference.</span></li>
-        </ul>
+      <div class="copy">
+        <p class="eyebrow" data-reveal><span class="num"></span>Visual system</p>
+        <h2 class="slide-h" data-reveal>Warmer and calmer than the first draft, across 100+ screens.</h2>
+        <dl class="why" data-reveal>
+          <div><dt>Choice</dt><dd>Move from the navy low-fidelity look to warm browns and creams.</dd></div>
+          <div><dt>Why</dt><dd>The subject is stress and emotion. The interface shouldn't feel clinical.</dd></div>
+          <div><dt>Result</dt><dd>One palette, type scale and icon set kept every screen consistent.</dd></div>
+        </dl>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 10. REFLECTION -->
-    <section class="cs" aria-labelledby="s-reflect">
-      <header class="cs-head">
-        <p class="label" id="s-reflect">Reflection</p>
-        <p class="cs-summary">My first UX project, and the habit I kept from it.</p>
-      </header>
-      <div class="cs-body">
-        <p class="reflection-text">I learned that research does more than inform the first design. It keeps the whole team on the core goal. When our prototype lost focus, the literature review showed us what to cut. I’ve carried that into every project since, starting with research before the first screen.</p>
+  <!-- BUILD -->
+  <section class="slide" data-title="Building it">
+    <div class="wrap">
+      <div class="stack-head">
+        <p class="eyebrow" data-reveal><span class="num"></span>Building it</p>
+        <h2 class="slide-h" data-reveal>After the internship, I spent 10 months turning my own designs into a working backend.</h2>
       </div>
-    </section>
-  </div>
+      <div class="stack-body">
+        <div class="stats" data-reveal>
+          <div><div class="n" data-count="10">10</div><div class="t">months coding most of the backend (Python, MongoDB)</div></div>
+          <div><div class="n" data-count="3">3</div><div class="t">people on the dev team; I built the API every screen depended on</div></div>
+          <div><div class="n">Weekly</div><div class="t">reviews with senior devs and UX designers kept the build true to the flows</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <div class="wrap">
-    <a class="case-next" href="wordtropolis.html">
-      <span class="label">Next case study</span>
-      <span class="case-next-title">Wordtropolis</span>
-    </a>
-  </div>
+  <!-- RESULTS + REFLECTION -->
+  <section class="slide" data-title="Results">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal><span class="num"></span>Results &amp; reflection</p>
+      <h2 class="slide-h" data-reveal>Research, design and backend are done. A senior developer took it from there.</h2>
+      <div class="results">
+        <div class="lesson" data-reveal>
+          <p class="k">What I learned</p>
+          <p>Research isn't only for the first design. When our prototype lost focus, the literature review showed us what to cut. I've started every project with research since.</p>
+        </div>
+        <div class="next-steps" data-reveal>
+          <p class="k">Where it is now</p>
+          <ul>
+            <li>Backend handed off Jun 2026</li>
+            <li>A senior developer is adding the AI reflection chatbot students asked for</li>
+            <li>Presented at a research-focused virtual conference</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide slide--next" data-title="Next">
+    <div class="wrap">
+      <a class="case-next" href="wordtropolis.html" data-reveal>
+        <span class="label">Next case study</span>
+        <span class="case-next-title">Wordtropolis</span>
+      </a>
+    </div>
+  </section>
 </main>
 
 <footer class="footer">

@@ -9,7 +9,7 @@
 <meta property="og:description" content="UX &amp; product designer with a computer science background. I research the problem, design the flow, and build it." />
 <meta property="og:image" content="https://ylee862.github.io/portfolio/images/fitoday/fitoday_hero.webp" />
 <meta property="og:url" content="https://ylee862.github.io/portfolio/" />
-<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -34,37 +34,44 @@
 <main>
 
   <!-- HERO -->
-  <section class="home-hero wrap" aria-label="Introduction">
-    <h1 class="display-name rise">Yedam Lee</h1>
+  <section class="home-hero wrap" aria-label="Introduction" data-scene>
+    <p class="hero-kicker" data-reveal="fade"><span class="dot" aria-hidden="true"></span>Product &amp; UX designer · Toronto · open to full-time roles</p>
+    <h1 class="display-name" data-reveal="line"><span>Yedam Lee</span></h1>
     <div class="hero-grid">
-      <div class="hero-copy rise rise-2">
-        <p class="hero-statement">I studied computer science, then got more curious about why people get stuck than about the code itself. Now I research the problem, design the flow, and build it.</p>
-        <div class="hero-actions">
+      <div class="hero-copy">
+        <!-- Opening option A (in use). Alternatives are listed in the handoff notes. -->
+        <p class="hero-statement" data-reveal>I notice where people <span class="scribble">hesitate<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 13 C 40 4, 80 17, 120 9 S 185 6, 197 11"/></svg></span>, work out whether it's a design problem or a product one, and then build the fix myself.</p>
+        <div class="hero-actions" data-reveal>
           <a href="#work" class="btn btn-solid">See the work</a>
           <a href="resume/Yedam_Lee_Resume_F.pdf" class="btn btn-line" target="_blank" rel="noopener">Resume (PDF)</a>
         </div>
       </div>
-      <dl class="details rise rise-3">
+      <dl class="details" data-reveal>
         <div class="details-row"><dt>Role</dt><dd>Product &amp; UX Designer</dd></div>
         <div class="details-row"><dt>Focus</dt><dd>Research, flows, front-end</dd></div>
         <div class="details-row"><dt>Background</dt><dd>Computer Science</dd></div>
         <div class="details-row"><dt>Currently</dt><dd>Fitoday, in App Store review</dd></div>
       </dl>
     </div>
+    <ul class="proof" data-reveal>
+      <li><div class="n">Solo → App Store</div><div class="t">Fitoday: survey, pivot, design and build, by me</div></li>
+      <li><div class="n">72%</div><div class="t">of 18 students said my well-being app design would help them</div></li>
+      <li><div class="n">5 weeks</div><div class="t">from sketch to a live app, HiHello</div></li>
+    </ul>
   </section>
 
   <!-- WORK -->
   <section class="wrap" id="work" aria-labelledby="work-title">
-    <div class="section-head">
+    <div class="section-head" data-reveal>
       <h2 class="section-title" id="work-title">Selected work</h2>
       <span class="label">2025–2026</span>
     </div>
 
     <ol class="work-list">
 
-      <li>
+      <li data-scene>
         <a class="work-row" href="fitoday.html">
-          <div class="work-meta">
+          <div class="work-meta" data-reveal>
             <span class="work-index">01 / 04</span>
             <h3 class="work-title">Fitoday</h3>
             <p class="work-kind">Solo product, in App Store review</p>
@@ -72,16 +79,16 @@
             <ul class="work-tags"><li>Research, PRD, usability testing</li><li>Product pivot, privacy by design</li><li>Expo, Supabase</li></ul>
             <span class="work-cta"><span class="btn btn-line btn-small">View case study</span></span>
           </div>
-          <div class="work-visual">
+          <div class="work-visual" data-reveal="mask">
             <img src="images/fitoday/fitoday_hero.webp" alt="Fitoday V3 screens" width="3200" height="2000">
             <span class="work-flag">In App Store review</span>
           </div>
         </a>
       </li>
 
-      <li>
+      <li data-scene>
         <a class="work-row" href="usri.html">
-          <div class="work-meta">
+          <div class="work-meta" data-reveal>
             <span class="work-index">02 / 04</span>
             <h3 class="work-title">Student Well-being App</h3>
             <p class="work-kind">UX research internship, then 10 months building it</p>
@@ -89,16 +96,20 @@
             <ul class="work-tags"><li>Literature review, surveys, think-aloud testing</li><li>Behavioural design</li><li>Figma</li></ul>
             <span class="work-cta"><span class="btn btn-line btn-small">View case study</span></span>
           </div>
-          <div class="work-visual">
-            <img loading="lazy" decoding="async" src="images/usri/usri_hero.webp" alt="Blurred screens of the student well-being app" width="1600" height="1126">
-            <span class="work-flag">Final UI confidential</span>
+          <div class="work-visual" data-reveal="mask">
+            <div class="stage stage--usri" aria-label="Abstracted screens of the student well-being app" role="img">
+              <div class="gphone"><div class="gscr"><div class="gb h w55"></div><div class="gcard"></div><div class="gdots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div><div class="gcard soft short"></div><div class="gcard pale short"></div><div class="gtab"><i></i><i></i><i></i></div></div></div>
+              <div class="gphone is-tall"><div class="gscr"><div class="gb h w70"></div><div class="grings"><i></i><i></i><i></i></div><div class="glevel"><i class="on"></i><i class="on"></i><i></i></div><div class="gchart"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><polyline points="4,22 18,40 30,52 46,30 58,38 72,20 86,26 96,14" fill="none" stroke="#8A4A1E" stroke-width="2.4" stroke-linecap="round"/></svg></div><div class="gtab"><i></i><i></i><i></i></div></div></div>
+              <div class="gphone"><div class="gscr" style="padding-top:44cqw"><div class="gb h w85" style="margin:0 auto"></div><div class="gb h w70" style="margin:0 auto"></div><div class="gbtn" style="margin-top:8cqw"></div><div class="gcircle"></div><div class="gtab"><i></i><i></i><i></i></div></div></div>
+            </div>
+            <span class="work-flag">Final UI under NDA · abstracted</span>
           </div>
         </a>
       </li>
 
-      <li>
+      <li data-scene>
         <a class="work-row" href="wordtropolis.html">
-          <div class="work-meta">
+          <div class="work-meta" data-reveal>
             <span class="work-index">03 / 04</span>
             <h3 class="work-title">Wordtropolis</h3>
             <p class="work-kind">University HCI team project</p>
@@ -106,15 +117,15 @@
             <ul class="work-tags"><li>Gamification, child-centred design</li><li>Visual direction, team of 6</li><li>Figma, Java Swing</li></ul>
             <span class="work-cta"><span class="btn btn-line btn-small">View case study</span></span>
           </div>
-          <div class="work-visual">
+          <div class="work-visual" data-reveal="mask">
             <img loading="lazy" decoding="async" src="images/wordtropolis/word_thumbnail.webp" alt="Wordtropolis game running on a laptop" width="1600" height="900">
           </div>
         </a>
       </li>
 
-      <li>
+      <li data-scene>
         <a class="work-row" href="hihello.html">
-          <div class="work-meta">
+          <div class="work-meta" data-reveal>
             <span class="work-index">04 / 04</span>
             <h3 class="work-title">HiHello</h3>
             <p class="work-kind">Solo, designed, coded and shipped</p>
@@ -122,7 +133,7 @@
             <ul class="work-tags"><li>Interaction design</li><li>Front-end, deployment</li><li>Figma, Claude Code, Cloudflare</li></ul>
             <span class="work-cta"><span class="btn btn-line btn-small">View case study</span></span>
           </div>
-          <div class="work-visual">
+          <div class="work-visual" data-reveal="mask">
             <img loading="lazy" decoding="async" src="images/hihello/hihello_hero.webp" alt="HiHello on a laptop: an envelope with a postcard and photo" width="1280" height="832">
             <span class="work-flag">Live</span>
           </div>
@@ -133,20 +144,24 @@
 
   <!-- ABOUT -->
   <section class="section wrap" id="about" aria-labelledby="about-title">
-    <div class="section-head">
+    <div class="section-head" data-reveal>
       <h2 class="section-title" id="about-title">About</h2>
       <span class="label">Yedam Lee</span>
     </div>
-    <div class="about-grid">
-      <div class="about-photo">
+    <div class="about-grid" data-scene>
+      <div class="about-photo" data-reveal="mask">
         <img loading="lazy" decoding="async" src="images/profile_pic.webp" alt="Portrait of Yedam Lee" width="900" height="1200">
       </div>
-      <div class="about-text">
+      <div class="about-text" data-reveal>
         <p class="about-lede">I design outward from friction: the moment someone hesitates, gets stuck, or quietly gives up.</p>
         <div class="about-body">
           <p>My habit is opening the apps I use every day and noticing where I hesitate. Then I ask whether it's a design problem or a product one: a confusing screen, or a feature that shouldn't exist yet.</p>
           <p>Because I can code, I take my own designs all the way to a working product. That keeps me honest about trade-offs, and I'm as willing to cut scope as I am to add polish.</p>
           <p>Every project, I ask the same three questions: what problem is this solving, is it the right problem right now, and what am I trading off by shipping it this way?</p>
+        </div>
+        <div class="sketchbook">
+          <figure><img loading="lazy" decoding="async" src="images/hihello/hihello_early_sketches.webp" alt="Hand-drawn sketches of an envelope and postcard pickers" width="2182" height="1538"><figcaption>Every project starts on paper. HiHello, week one.</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="images/hihello/hihello_early_idea_gathering.webp" alt="Handwritten list of what's fun about sending postcards" width="2182" height="1538"><figcaption>The list that decided what to keep and what to cut.</figcaption></figure>
         </div>
         <dl class="about-facts">
           <div class="details-row"><dt>Methods</dt><dd>Surveys, think-aloud testing, PRDs, design systems</dd></div>
@@ -160,11 +175,11 @@
 
   <!-- CONTACT -->
   <section class="section wrap" id="contact" aria-labelledby="contact-title">
-    <div class="section-head">
+    <div class="section-head" data-reveal>
       <h2 class="section-title" id="contact-title">Contact</h2>
       <span class="label">Reply within 24 hours</span>
     </div>
-    <a href="mailto:ylee862ylee@gmail.com" class="contact-email">ylee862ylee@gmail.com</a>
+    <a href="mailto:ylee862ylee@gmail.com" class="contact-email" data-reveal>ylee862ylee@gmail.com</a>
     <div class="contact-row">
       <span>Open to full-time product and UX design roles.</span>
       <div class="contact-links">
@@ -173,6 +188,10 @@
         <a href="resume/Yedam_Lee_Resume_F.pdf" target="_blank" rel="noopener">Resume</a>
       </div>
     </div>
+    <a class="letter-invite" href="https://hihello.hi862.workers.dev" target="_blank" rel="noopener" data-reveal>
+      <span class="mini-env" aria-hidden="true"></span>
+      <span><b>Prefer something slower?</b> Seal me a letter on HiHello and email me the link. I'll open it in five days.</span>
+    </a>
   </section>
 
 </main>
