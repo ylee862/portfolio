@@ -163,21 +163,84 @@
   window.addEventListener('resize', requestTick);
   onScroll();
 
-  /* ---------- Keyboard: one slide at a time ---------- */
-  if (slides.length > 2) {
+  /* ---------- Pager: one wheel gesture or key press = exactly one slide ---------- */
+  var pagerOn = slides.length > 2 && root.classList.contains('snap');
+  if (pagerOn) {
+    var nav = document.querySelector('.nav');
+    var mq = window.matchMedia('(min-width: 901px) and (min-height: 620px) and (pointer: fine)');
+    var animating = false, locked = false, quietTimer = null, lastAbs = 0;
+    function navH() { return nav ? nav.offsetHeight : 0; }
+    function topOf(s) { return Math.round(s.getBoundingClientRect().top + window.scrollY - navH()); }
+    function indexNow() {
+      var y = window.scrollY, idx = -1;
+      for (var i = 0; i < slides.length; i++) if (topOf(slides[i]) <= y + 8) idx = i;
+      return idx;
+    }
+    function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+    function goTo(i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      var from = window.scrollY, to = topOf(slides[i]);
+      if (reduce || Math.abs(to - from) < 2) { window.scrollTo({ top: to, behavior: 'instant' }); return; }
+      animating = true; locked = true;
+      var start = null, dur = 820;
+      function step(t) {
+        if (!start) start = t;
+        var p = Math.min((t - start) / dur, 1);
+        window.scrollTo({ top: from + (to - from) * ease(p), behavior: 'instant' });
+        if (p < 1) requestAnimationFrame(step);
+        else { animating = false; armQuiet(); }
+      }
+      requestAnimationFrame(step);
+    }
+    // Trackpads keep firing wheel events after a swipe; wait for them to stop
+    function armQuiet() {
+      clearTimeout(quietTimer);
+      quietTimer = setTimeout(function () { if (!animating) locked = false; }, 160);
+    }
+    window.addEventListener('wheel', function (e) {
+      if (!mq.matches || e.ctrlKey || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+      if (document.querySelector('.lightbox.open')) return;
+      var abs = Math.abs(e.deltaY);
+      if (animating) { e.preventDefault(); lastAbs = abs; return; }
+      if (locked) {
+        // a fresh gesture is stronger than the fading tail of the last one
+        if (abs > Math.max(lastAbs * 1.6, 24)) locked = false;
+        else { e.preventDefault(); lastAbs = abs; armQuiet(); return; }
+      }
+      lastAbs = abs;
+      if (abs < 2) return;
+      var dir = e.deltaY > 0 ? 1 : -1;
+      var i = indexNow();
+      var vh = window.innerHeight;
+      if (i >= 0) {
+        var r = slides[i].getBoundingClientRect();
+        // let tall slides (and the footer) scroll normally until their edge
+        if (dir > 0 && r.bottom > vh + 2) return;
+        if (dir < 0 && r.top < navH() - 2) return;
+        if (dir > 0 && i === slides.length - 1) return;
+      }
+      if (dir < 0 && i <= 0) { if (i === 0 && window.scrollY > topOf(slides[0]) + 2) { e.preventDefault(); goTo(0); } return; }
+      e.preventDefault();
+      goTo(i + dir);
+    }, { passive: false });
+
     document.addEventListener('keydown', function (e) {
       if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
       var t = e.target;
       if (t && (t.isContentEditable || /INPUT|TEXTAREA|SELECT/.test(t.tagName))) return;
       if (document.querySelector('.lightbox.open')) return;
       var dir = 0;
-      if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === 'j') dir = 1;
-      if (e.key === 'ArrowUp' || e.key === 'PageUp' || e.key === 'k') dir = -1;
-      if (!dir) return;
-      var target = slides[Math.max(0, Math.min(slides.length - 1, current + dir))];
-      if (!target) return;
+      if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === 'j' || (e.key === ' ' && !e.shiftKey)) dir = 1;
+      if (e.key === 'ArrowUp' || e.key === 'PageUp' || e.key === 'k' || (e.key === ' ' && e.shiftKey)) dir = -1;
+      if (!dir || animating) return;
+      var i = indexNow();
+      if (dir > 0 && i === slides.length - 1) return;
       e.preventDefault();
-      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      goTo(i + dir);
+    });
+
+    links.forEach(function (a, i) {
+      a.addEventListener('click', function (e) { e.preventDefault(); goTo(i); history.replaceState(null, '', a.getAttribute('href')); });
     });
   }
 

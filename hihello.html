@@ -11,7 +11,7 @@
 <script>document.documentElement.classList.add('js');try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=EB+Garamond&family=Playfair+Display:wght@500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -38,18 +38,21 @@
       <div class="case-crumbs" data-reveal="fade"><a href="index.html#work">← All work</a><span>Case study 04 / 04</span></div>
       <div class="stage stage--hihello" data-reveal="scale" style="margin-top:clamp(20px,3vh,32px)">
         <div class="envelope">
-          <div class="env-back"></div>
-          <div class="env-letter">
-            <span class="env-hi">hi</span>
-            <span class="env-photo p1"><img src="images/hihello/hihello_photo_1.webp" alt="" width="184" height="84"></span>
-            <span class="env-photo p2"><img src="images/hihello/hihello_photo_2.webp" alt="" width="184" height="74"></span>
-            <span class="env-sign">hi-hello</span>
+          <svg class="layer hh-back" viewBox="0 0 500 525" preserveAspectRatio="none" aria-hidden="true"><path d="M0 225H500V525H0Z" fill="#FFFAFA" fill-opacity="0.3"/></svg>
+          <div class="hh-card">
+            <svg class="hh-doodle" viewBox="0 0 300 400" preserveAspectRatio="none" aria-hidden="true"><path d="M1.14 76.94C1.14 76.94 159.03 -8.82 192.16 4.27C225.29 17.36 226.33 95.10 157.86 151.39C89.39 207.68 47.21 257.21 64.86 289.64C82.52 322.08 162.76 290.43 223.97 249.57C285.18 208.70 308.83 162.01 323.26 170.55C337.70 179.08 305.48 268.83 270.23 317.64C245.91 351.31 174.22 394.79 174.22 394.79"/></svg>
+            <p class="hh-text">Hi, how are you doing? I miss you a lot and wanted to catch up. I recently moved to Spain, and I'll share some pictures with you. It's been beautiful.</p>
           </div>
-          <div class="env-front"></div>
-          <div class="env-flap"></div>
-          <div class="env-seal"></div>
+          <figure class="hh-photo"><img src="images/hihello/hihello_envelope_photo.webp" alt="" width="900" height="675"></figure>
+          <svg class="layer hh-front" viewBox="0 0 500 525" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 225L88.581 267.076C95.556 270.389 100 277.3 100 285.021C100 337.57 100 525 100 525H0V225Z" fill="#FFFAFA" fill-opacity="0.5"/>
+            <path d="M500 225L411.419 267.076C404.444 270.389 400 277.3 400 285.021C400 337.57 400 525 400 525H500V225Z" fill="#FFFAFA" fill-opacity="0.5"/>
+            <path d="M37.035 319.454C38.751 309.929 47.041 303 56.718 303H443.282C452.959 303 461.249 309.929 462.965 319.454L500 525H0L37.035 319.454Z" fill="#FFFAFA" fill-opacity="0.5"/>
+          </svg>
+          <svg class="hh-flap" viewBox="0 0 500 228" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H500C500 0 303.116 228 250 228C196.884 228 0 0 0 0Z" fill="#FFFAFA" fill-opacity="0.45"/></svg>
+          <span class="hh-stamp">hi-hello</span>
         </div>
-        <p class="stage-note">Tap the envelope</p>
+        <p class="stage-note">tap the envelope</p>
       </div>
       <div class="cover-head">
         <h1 class="cover-title" data-reveal="line"><span>HiHello</span></h1>
