@@ -951,6 +951,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   margin-left: -0.04em;
 }
 .cover-title--long { font-size: clamp(48px, 7.2vw, 112px); }
+.cover-title--mid { font-size: clamp(52px, 8.4vw, 130px); }
 .cover-line {
   grid-column: 9 / span 4;
   font-size: clamp(18px, 1.5vw, 21px); line-height: 1.38; letter-spacing: -0.01em;
@@ -987,7 +988,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* phone frame for real screen recordings */
 /* iPhone 15 Pro proportions: thin black bezel, titanium rim, side buttons */
 .phone {
-  display: block; position: relative; padding: 0;
+  display: flow-root; position: relative; padding: 0;
   background: #0c0c0d; border-radius: 15.2% / 7%;
   box-shadow:
     inset 0 0 0 1px #5d5b58, inset 0 0 0 2.5px #2a2927,
@@ -1261,3 +1262,5 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .slide--cover .rise-row { margin-top: clamp(20px, 3vh, 40px); }
 .rise-card .phone { width: min(17vw, 19.5vh); }
 .rise-card.is-tall .phone { width: min(20vw, 22vh); }
+/* Give the reveal mask room for descenders (g, p, y) and the last glyph's overhang */
+.js .cover-title[data-reveal="line"], .js .case-next-title[data-reveal="line"] { padding: 0 .12em .16em 0; margin-bottom: -.16em; }
