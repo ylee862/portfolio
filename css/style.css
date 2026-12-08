@@ -986,19 +986,19 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .rise-card:not(.is-tall) { margin-bottom: clamp(0px, 3vh, 36px); }
 
 /* phone frame for real screen recordings */
-/* iPhone 15 Pro proportions: thin black bezel, titanium rim, side buttons */
+/* iPhone 15 Pro mockup: titanium frame (SVG) over the real screen recording */
 .phone {
-  display: flow-root; position: relative; padding: 0;
-  background: #0c0c0d; border-radius: 15.2% / 7%;
-  box-shadow:
-    inset 0 0 0 1px #5d5b58, inset 0 0 0 2.5px #2a2927,
-    0 1px 0 .5px #8d8a85,
-    0 30px 50px -18px rgba(20,18,15,.38), 0 12px 18px -10px rgba(20,18,15,.25);
+  display: block; position: relative; aspect-ratio: 722 / 1466;
+  filter: drop-shadow(0 2px 3px rgba(20,18,15,.18)) drop-shadow(0 26px 34px rgba(20,18,15,.2));
 }
-.phone::before, .phone::after { content: ''; position: absolute; width: 1.4%; background: #3d3b38; border-radius: 2px; }
-.phone::before { left: -1.1%; top: 17%; height: 3.4%; }
-.phone::after { right: -1.1%; top: 27%; height: 10%; }
-.phone video, .phone img, .tiles .phone img, .tiles .phone video, .work-visual .phone img { width: 93.8%; margin: 3.1%; height: auto; display: block; border-radius: 12.6% / 5.8%; background: #f7f7f7; max-height: none; }
+.phone::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: url(../images/iphone-15-pro-frame.svg) center / 100% 100% no-repeat;
+}
+.phone video, .phone img, .tiles .phone img, .tiles .phone video, .work-visual .phone img {
+  position: absolute; left: 4.917%; top: 1.842%; width: 90.166%; height: 96.316%; margin: 0;
+  object-fit: cover; display: block; border-radius: 13.98% / 6.445%; background: #f7f7f7; max-height: none;
+}
 
 /* ---------- At a glance ---------- */
 .glance {
@@ -1246,19 +1246,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (prefers-reduced-motion: reduce) { .js .growth-rings path { stroke-dashoffset: 0; transition: none; } }
 .work-visual .growth-rings { right: -14cqw; }
 
-/* Fitoday home thumbnail: three real-proportion iPhones on a flat ground */
-.fit-thumb {
-  position: absolute; inset: 0; background: #E4E1DA;
-  display: flex; justify-content: center; align-items: flex-start; gap: 4.2%;
-  padding-top: 7%; overflow: hidden;
+/* Fitoday home thumbnail: iPhone 15 Pro mockups on the brand navy */
+.fit-thumb { position: absolute; inset: 0; background: #0D1F3C; overflow: hidden; }
+.fit-thumb .phone {
+  position: absolute; width: 27%; top: 13%;
+  filter: drop-shadow(0 30px 40px rgba(0,0,0,.45)) drop-shadow(0 4px 8px rgba(0,0,0,.3));
+  transition: transform 1s var(--ease);
 }
-[data-theme="dark"] .fit-thumb { background: #2A2926; }
-.fit-thumb .phone { width: 27.5%; flex: 0 0 auto; transition: transform .9s var(--ease); }
-.fit-thumb .phone:nth-child(1), .fit-thumb .phone:nth-child(3) { margin-top: 11%; }
-.fit-thumb .phone img { height: auto; object-fit: initial; transform: none !important; }
-.work-row:hover .fit-thumb .phone:nth-child(1) { transform: translateY(-3%); }
-.work-row:hover .fit-thumb .phone:nth-child(2) { transform: translateY(-5%); }
-.work-row:hover .fit-thumb .phone:nth-child(3) { transform: translateY(-3%); }
+.fit-thumb .phone img { transform: none !important; }
+.fit-thumb .phone:nth-child(1) { left: 17%; top: 21%; transform: rotate(-6deg); z-index: 1; }
+.fit-thumb .phone:nth-child(3) { right: 17%; top: 21%; transform: rotate(6deg); z-index: 1; }
+.fit-thumb .phone:nth-child(2) { left: 50%; width: 30%; top: 9%; transform: translateX(-50%); z-index: 2; }
+.work-row:hover .fit-thumb .phone:nth-child(1) { transform: rotate(-8deg) translate(-4%, -2%); }
+.work-row:hover .fit-thumb .phone:nth-child(3) { transform: rotate(8deg) translate(4%, -2%); }
+.work-row:hover .fit-thumb .phone:nth-child(2) { transform: translateX(-50%) translateY(-3%); }
 .slide--cover .rise-row { margin-top: clamp(20px, 3vh, 40px); }
 .rise-card .phone { width: min(17vw, 19.5vh); }
 .rise-card.is-tall .phone { width: min(20vw, 22vh); }

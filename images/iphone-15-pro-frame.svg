@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 0 722 1466" width="722" height="1466">
+  <defs>
+    <!-- natural titanium band -->
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5f5d59"/>
+      <stop offset=".012" stop-color="#c9c6bf"/>
+      <stop offset=".03" stop-color="#8d8a84"/>
+      <stop offset=".5" stop-color="#a19e97"/>
+      <stop offset=".97" stop-color="#8d8a84"/>
+      <stop offset=".988" stop-color="#c9c6bf"/>
+      <stop offset="1" stop-color="#5f5d59"/>
+    </linearGradient>
+    <linearGradient id="bandV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".35"/>
+      <stop offset=".02" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".98" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6d6b67"/>
+      <stop offset=".5" stop-color="#b9b6af"/>
+      <stop offset="1" stop-color="#7d7b76"/>
+    </linearGradient>
+    <mask id="screen">
+      <rect x="-8" y="0" width="722" height="1466" fill="#fff"/>
+      <rect x="27.5" y="27" width="651" height="1412" rx="91" fill="#000"/>
+    </mask>
+  </defs>
+  <!-- side buttons (behind the band) -->
+  <rect x="-5" y="252" width="8" height="66" rx="3" fill="url(#btn)"/>
+  <rect x="-5" y="372" width="8" height="118" rx="3" fill="url(#btn)"/>
+  <rect x="-5" y="516" width="8" height="118" rx="3" fill="url(#btn)"/>
+  <rect x="703" y="436" width="8" height="186" rx="3" fill="url(#btn)"/>
+  <g mask="url(#screen)">
+    <rect x="0" y="0" width="706" height="1466" rx="118" fill="url(#band)"/>
+    <rect x="0" y="0" width="706" height="1466" rx="118" fill="url(#bandV)"/>
+    <rect x=".75" y=".75" width="704.5" height="1464.5" rx="117.3" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+    <!-- inner chamfer + black glass border -->
+    <rect x="6" y="6" width="694" height="1454" rx="112" fill="#2b2a28"/>
+    <rect x="8.5" y="8.5" width="689" height="1449" rx="109.5" fill="#050505"/>
+    <rect x="9.5" y="9.5" width="687" height="1447" rx="108.5" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="1"/>
+  </g>
+</svg>
