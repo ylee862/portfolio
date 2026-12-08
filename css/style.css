@@ -1265,3 +1265,5 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .rise-card.is-tall .phone { width: min(20vw, 22vh); }
 /* Give the reveal mask room for descenders (g, p, y) and the last glyph's overhang */
 .js .cover-title[data-reveal="line"], .js .case-next-title[data-reveal="line"] { padding: 0 .12em .16em 0; margin-bottom: -.16em; }
+.stack-body .frame.hug { width: fit-content; max-width: 100%; margin: 0 auto; }
+.stack-body .frame.hug img { width: auto; max-width: 100%; max-height: 62vh; display: block; }
