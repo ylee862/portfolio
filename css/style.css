@@ -1205,7 +1205,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .so-col:first-child .so-n { color: #EA9B5B; }
 .so-t { font-size: 15.5px; line-height: 1.45; max-width: 16em; color: #7C3A0B; }
 .so-arrow { font-size: clamp(28px, 3vw, 44px); color: #7C3A0B; }
-.cover-frame img { width: 100%; max-height: 37vh; object-fit: cover; }
 
 /* Keep every slide within one screen on desktop */
 .rise-card .phone { width: min(15vw, 16.5vh); }
@@ -1213,3 +1212,30 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .stack-body .frame video, .stack-body .frame img { max-height: 54vh; width: auto; margin: 0 auto; }
 .stack-body .frame.fill img { max-height: 60vh; width: 100%; object-fit: contain; }
 .split .media.tiles img { max-height: 30vh; object-fit: cover; width: 100%; }
+
+/* USRI cover: growth rings (no product screens) */
+.growth {
+  position: relative; overflow: hidden; container-type: size;
+  background: #522709; color: #FBE9C8;
+}
+.work-visual .growth { position: absolute; inset: 0; }
+.cover-growth { border-radius: var(--radius); overflow: hidden; }
+.cover-growth .growth { height: clamp(240px, 37vh, 380px); }
+.growth-rings {
+  position: absolute; top: 50%; right: -6cqw; height: min(150cqh, 58cqw); aspect-ratio: 1;
+  transform: translateY(-50%); overflow: visible;
+}
+.growth-rings path { fill: none; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.js .growth-rings path { stroke-dashoffset: 1; transition: stroke-dashoffset 1.6s var(--ease); transition-delay: calc(.35s + var(--d) * .16s); }
+.js .is-in .growth-rings path { stroke-dashoffset: 0; }
+.growth-h {
+  position: absolute; left: 7cqw; top: 50%; transform: translateY(-62%); margin: 0;
+  font-size: min(5.6cqw, 13cqh); line-height: 1.08; font-weight: 600; letter-spacing: -0.03em;
+}
+.growth-h span { display: block; }
+.growth-h .em { color: #EA9B5B; }
+.growth-k { position: absolute; left: 7cqw; bottom: 9cqh; margin: 0; font-size: max(11px, min(1.9cqw, 4.2cqh)); color: #F1E4D5; }
+.work-row:hover .growth-rings { transform: translateY(-50%) rotate(8deg); }
+.growth-rings { transition: transform 1.2s var(--ease); }
+@media (prefers-reduced-motion: reduce) { .js .growth-rings path { stroke-dashoffset: 0; transition: none; } }
+.work-visual .growth-rings { right: -14cqw; }
