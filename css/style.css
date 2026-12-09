@@ -1159,7 +1159,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
    ========================================================================== */
 /* Opening: oversized name bottom-left, one short note beside it */
 .hero-mega {
-  min-height: calc(100svh - var(--nav-h));
+  /* Shorter than the viewport so the first project peeks above the fold */
+  min-height: min(calc(100svh - var(--nav-h)), 460px);
   display: flex; flex-direction: column; justify-content: flex-end;
   padding-top: 40px; padding-bottom: clamp(28px, 5vh, 64px);
 }
