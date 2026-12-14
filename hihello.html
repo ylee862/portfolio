@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>HiHello | Yedam Lee</title>
-<meta name="description" content="HiHello case study: a digital letter-writing web app with a sealed envelope and a five-day wait, designed, coded, and deployed solo by Yedam Lee." />
+<meta name="description" content="HiHello case study: a digital postcard you seal and your friend opens five days later. Designed, coded and shipped solo to the web and the App Store by Yedam Lee." />
 <meta property="og:title" content="HiHello | Yedam Lee" />
 <meta property="og:description" content="A digital letter-writing app, designed, coded, and deployed solo." />
 <meta property="og:image" content="https://ylee862.github.io/portfolio/images/hihello/hihello_mockup.webp" />
@@ -56,13 +56,13 @@
       </div>
       <div class="cover-head">
         <h1 class="cover-title" data-reveal="line"><span>HiHello</span></h1>
-        <p class="cover-line" data-reveal>A digital letter you seal before sending. Your friend sees it waiting, but can't open it for five days.<br><a href="https://hihello.hi862.workers.dev" class="btn btn-solid" target="_blank" rel="noopener">Try the live app ↗</a></p>
+        <p class="cover-line" data-reveal>A digital letter you seal before sending. Your friend sees it waiting, but can't open it for five days.<br><a href="https://hihello.hi862.workers.dev" class="btn btn-solid" target="_blank" rel="noopener">Try it on the web ↗</a></p>
       </div>
       <dl class="meta" data-reveal>
         <div><dt>Role</dt><dd>Solo: product design and development</dd></div>
         <div><dt>Timeline</dt><dd>5 weeks</dd></div>
-        <div><dt>Tools</dt><dd>Figma, Claude Code, Cloudflare</dd></div>
-        <div><dt>Status</dt><dd>Live, used by 4 people so far</dd></div>
+        <div><dt>Tools</dt><dd>Figma, Expo (React Native), Cloudflare, Claude Code</dd></div>
+        <div><dt>Status</dt><dd>On the App Store and the web</dd></div>
       </dl>
     </div>
   </section>
@@ -75,7 +75,7 @@
       <div class="glance">
         <div data-reveal><p class="k">Problem</p><p>Messages are instant to send, and just as quick to forget.</p></div>
         <div data-reveal><p class="k">Decision</p><p><strong>Keep the rituals of a letter</strong> (choosing, sealing, waiting) and cut the chores.</p></div>
-        <div data-reveal><p class="k">Result</p><p>Live in 5 weeks. Early users said they <strong>put more thought into what they wrote</strong>.</p></div>
+        <div data-reveal><p class="k">Result</p><p>Live on the web in 5 weeks, then <strong>shipped to the App Store</strong>. Early users said they put more thought into what they wrote.</p></div>
         <div data-reveal><p class="k">Built</p><p><strong>20+ screens and 6 postcard styles</strong>, designed, coded and deployed solo.</p></div>
       </div>
     </div>
@@ -178,9 +178,28 @@
       <p class="statement" data-reveal style="margin-top:22px">“I sent my friends genuine messages that I thought about before writing.”</p>
       <p class="statement-sub" data-reveal>Two of three described exactly the behaviour the rituals were designed for. The third asked for things I chose not to build yet.</p>
       <div class="statement-cols">
-        <div data-reveal><span class="k">“I wish I could upload my own postcard”</span>A possible next feature. For now, six keeps choosing quick.</div>
+        <div data-reveal><span class="k">“I wish I could upload my own postcard”</span>Added in the iOS app: pick one of six papers or use your own image.</div>
         <div data-reveal><span class="k">“I hope there's an actual domain”</span>Not yet. The idea needs proving before a paid domain.</div>
         <div data-reveal><span class="k">Nobody mentioned</span>The wait itself, which is still unproven.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP STORE -->
+  <section class="slide" data-title="App Store">
+    <div class="wrap">
+      <div class="stack-head">
+        <p class="eyebrow" data-reveal><span class="num"></span>App Store</p>
+        <h2 class="slide-h" data-reveal>Then I took it native, and shipped it to the App Store.</h2>
+      </div>
+      <div class="stack-body">
+        <div class="frame hug zoom" data-reveal="mask"><img loading="lazy" decoding="async" src="images/hihello/hihello_app_store.webp" alt="The seven App Store screenshots: write it like a real letter, tuck it in and seal it, it flies for 5 days, then you have mail, words and photos just as they were sent, and no account, no ads" width="2400" height="745"></div>
+        <dl class="why why--row" data-reveal>
+          <div><dt>Same idea</dt><dd>Write, seal, wait five days. The app and the web share one backend, so a link opens in either.</dd></div>
+          <div><dt>New</dt><dd>Your own image as the postcard, the feature a tester asked for.</dd></div>
+          <div><dt>Safety</dt><dd>Report, block and a word filter, required for apps where strangers can send content.</dd></div>
+          <div><dt>Privacy</dt><dd>No account, no ads. Postcards you receive stay on your phone.</dd></div>
+        </dl>
       </div>
     </div>
   </section>
@@ -211,12 +230,12 @@
   <section class="slide" data-title="Results">
     <div class="wrap">
       <p class="eyebrow" data-reveal><span class="num"></span>Results &amp; reflection</p>
-      <h2 class="slide-h" data-reveal>Designed, coded and deployed solo.</h2>
+      <h2 class="slide-h" data-reveal>Designed, coded and shipped solo, from web to App Store.</h2>
       <div class="results">
         <div class="stats" data-reveal>
           <div><div class="n" data-count="5">5</div><div class="t">weeks from idea to live</div></div>
           <div><div class="n" data-count="6">6</div><div class="t">postcard styles and photo frames, designed in Figma</div></div>
-          <div><div class="n" data-count="4">4</div><div class="t">people using it so far</div></div>
+          <div><div class="n" data-count="5">5</div><div class="t">countries on the App Store at launch</div></div>
         </div>
         <div class="lesson" data-reveal>
           <p class="k">What I learned</p>
@@ -225,9 +244,9 @@
         <div class="next-steps" data-reveal>
           <p class="k">Build</p>
           <ul>
-            <li>Responsive web app with a small backend API</li>
+            <li>iOS app (Expo) and a web app on one Cloudflare backend</li>
             <li>Claude Code sped up the front-end; every interaction decision was mine</li>
-            <li><a href="https://hihello.hi862.workers.dev" target="_blank" rel="noopener">Send a letter on HiHello ↗</a></li>
+            <li><a href="https://hihello.hi862.workers.dev" target="_blank" rel="noopener">Send a postcard on the web ↗</a></li>
           </ul>
         </div>
       </div>
